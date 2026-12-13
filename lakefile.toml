@@ -9,22 +9,22 @@ leanOptions = [
 [[require]]
 name = "HexPoly"
 git = "https://github.com/leanprover/hex-poly.git"
-rev = "v0.12.0"
+rev = "v0.13.0"
 
 [[require]]
 name = "HexPolyTheory"
 git = "https://github.com/leanprover/hex-poly-theory.git"
-rev = "v0.12.0"
+rev = "v0.13.0"
 
 [[require]]
 name = "HexSparsePoly"
 git = "https://github.com/leanprover/hex-sparse-poly.git"
-rev = "v0.12.0"
+rev = "v0.13.0"
 
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
-rev = "6b7abb3c7686292736be2955bd3eb9ebf63b456a"
+rev = "074063781836922cb02701cd12943c9f51731afa"
 
 [[lean_lib]]
 name = "HexSparsePolyTheory"
